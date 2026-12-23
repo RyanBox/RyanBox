@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @RyanBox
 - 👀 I’m interested in ... computers and philosophy
-- 🌱 I’m currently learning ... C++
 - 💞️ I’m looking to collaborate on ... open source projects and begin to build my abilities  
 
 
